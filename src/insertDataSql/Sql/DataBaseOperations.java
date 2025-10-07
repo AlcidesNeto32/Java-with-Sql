@@ -11,7 +11,7 @@ public class DataBaseOperations {
             try {
                 conn = DriverManager.getConnection(url, user, password);
             } catch (SQLException e) {
-                e.printStackTrace();
+               throw new DataBaseException(e.getMessage());
             }
         }
         return conn;

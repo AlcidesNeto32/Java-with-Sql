@@ -1,4 +1,7 @@
-package insertDataSql.Sql;
+package insertDataSql.Sql.OperationsWithSql;
+
+import insertDataSql.Sql.DataBaseException;
+import insertDataSql.Sql.DataBaseOperations;
 
 import java.sql.*;
 

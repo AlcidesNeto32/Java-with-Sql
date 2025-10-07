@@ -15,6 +15,8 @@ public class SqlConnection {
         // You need an object of a class that implements this interface (this class is provided by the driver, but you don't need to worry about it).
         Statement statement = null;
         //The object used for executing a static SQL statement and returning the results it produces.
+        PreparedStatement preparedStatement = null;
+        //The PreparedStatement in Java is a part of the java.sql package and is used to execute parametrized query.
 
         try {
             connection = DataBaseOperations.getConnection(URL,USER,PASSWORD);
